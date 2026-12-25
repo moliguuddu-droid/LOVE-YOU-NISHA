@@ -1,0 +1,8 @@
+{
+  "appId": "com.loveyou.nisha142",
+  "appName": "LOVE YOU NISHA",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
